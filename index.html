@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210d25">
+  <title>Happy Birthday, My Love ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="stars" aria-hidden="true"></div>
+  <div class="floating-hearts" id="hearts" aria-hidden="true"></div>
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+
+  <button class="music-control" id="musicButton" aria-label="Putar musik">♫</button>
+
+  <audio id="birthdayMusic" loop preload="auto">
+    <source src="musik/hbd.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- PASSWORD SCREEN -->
+  <section class="screen active" id="passwordScreen">
+    <div class="hero">
+
+      <div class="hero-heart">♡</div>
+
+      <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+
+      <h1>
+        Happy Birthday<br>
+        <span>My Love</span>
+      </h1>
+
+      <div class="divider">✦ ♡ ✦</div>
+
+      <p class="description">
+        Hari ini adalah hari spesial seseorang<br>
+        yang sangat berarti dalam hidupku.
+      </p>
+
+      <div class="glass-card">
+
+        <div class="lock-icon">♡</div>
+
+        <h2>One Little Secret</h2>
+
+        <p>Masukkan password untuk membuka kejutanmu.</p>
+
+        <form id="passwordForm">
+
+          <input id="passwordInput" type="password" placeholder="Masukkan password..." autocomplete="off" required>
+
+          <button class="main-button" type="submit">
+            Buka Kejutan ♡
+          </button>
+
+        </form>
+
+        <p id="passwordMessage" class="message"></p>
+
+      </div>
+
+      <p class="bottom-note">Made with all my love ♡</p>
+
+    </div>
+  </section>
+
+  <!-- ENVELOPE SCREEN -->
+  <section class="screen" id="envelopeScreen">
+
+    <div class="content">
+
+      <p class="small-title">A LETTER FOR YOU</p>
+
+      <h1 class="section-title">
+        Ada sesuatu<br>
+        <span>untukmu...</span>
+      </h1>
+
+      <p class="description">
+        Buka surat kecil ini, sayang.
+      </p>
+
+      <button class="envelope-button" id="openEnvelope">
+
+        <div class="envelope">
+
+          <div class="envelope-paper">
+            Untuk kamu ♡
+          </div>
+
+          <div class="envelope-flap"></div>
+
+          <div class="envelope-heart">♥</div>
+
+        </div>
+
+      </button>
+
+      <p class="hint">
+        Sentuh amplopnya untuk membuka
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CAKE SCREEN -->
+  <section class="screen" id="cakeScreen">
+
+    <div class="content">
+
+      <p class="small-title">MAKE A WISH</p>
+
+      <h1 class="section-title">
+        Make a Wish,<br>
+        <span>Birthday Girl ♡</span>
+      </h1>
+
+      <p class="description">
+        Pejamkan mata sebentar dan buat harapanmu.
+      </p>
+
+      <div class="cake-area">
+
+        <div class="cake-glow"></div>
+
+        <div class="cake">
+
+          <div class="candles">
+
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+
+            <div class="candle">
+              <span class="flame"></span>
+            </div>
+
+          </div>
+
+          <div class="cake-top">
+            <span class="berry">♥</span>
+            <span class="berry">♥</span>
+            <span class="berry">♥</span>
+          </div>
+
+          <div class="cake-tier tier-one"></div>
+          <div class="cake-tier tier-two"></div>
+          <div class="cake-tier tier-three"></div>
+
+          <div class="cake-plate"></div>
+
+        </div>
+
+      </div>
+
+      <p id="wishMessage" class="description">
+        Semoga semua harapan baikmu menjadi nyata ♡
+      </p>
+
+      <button class="main-button" id="blowButton">
+        Tiup Lilinnya ✨
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- GIFT SCREEN -->
+  <section class="screen" id="giftScreen">
+
+    <div class="content">
+
+      <p class="small-title">A SPECIAL PRESENT</p>
+
+      <h1 class="section-title">
+        A Little Gift<br>
+        <span>For You</span>
+      </h1>
+
+      <p class="description">
+        Ada hadiah kecil yang ingin aku berikan.
+      </p>
+
+      <button class="gift-button" id="giftButton">
+
+        <div class="gift-box">
+
+          <div class="gift-lid">
+            <div class="gift-bow"></div>
+          </div>
+
+          <div class="gift-body">
+            <div class="gift-ribbon"></div>
+          </div>
+
+          <div class="gift-sparkle">✦</div>
+          <div class="gift-sparkle sparkle-two">✧</div>
+
+        </div>
+
+      </button>
+
+      <p id="giftMessage" class="description">
+        Sentuh kotak hadiah untuk membukanya ♡
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY SCREEN -->
+  <section class="screen" id="galleryScreen">
+
+    <div class="content">
+
+      <p class="small-title">OUR LITTLE MEMORIES</p>
+
+      <h1 class="section-title">
+        Beautiful Moments<br>
+        <span>With You</span>
+      </h1>
+
+      <p class="description">
+        Beberapa momen yang ingin selalu kuingat.
+      </p>
+
+      <div class="photo-grid">
+
+        <button class="photo-card" data-photo="images/4.jpeg">
+
+          <img src="images/4.jpeg" alt="Kenangan pertama" loading="lazy">
+
+          <span>My favorite memory ♡</span>
+
+        </button>
+
+        <button class="photo-card" data-photo="images/5.jpeg">
+
+          <img src="images/5.jpeg" alt="Kenangan kedua" loading="lazy">
+
+          <span>Beautiful days</span>
+
+        </button>
+
+        <button class="photo-card" data-photo="images/3.jpeg">
+
+          <img src="images/3.jpeg" alt="Kenangan ketiga" loading="lazy">
+
+          <span>Always you</span>
+
+        </button>
+
+      </div>
+
+      <p class="hint">
+        Sentuh foto untuk melihat lebih besar.
+      </p>
+
+      <button class="main-button" id="toLetter">
+        Ada surat untukmu ♡
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- PHOTO VIEWER -->
+  <div class="photo-viewer" id="photoViewer">
+
+    <button id="closeViewer">×</button>
+
+    <img id="viewerImage" src="" alt="Foto kenangan">
+
+  </div>
+
+  <!-- LETTER SCREEN -->
+  <section class="screen" id="letterScreen">
+
+    <div class="content">
+
+      <p class="small-title">FROM MY HEART</p>
+
+      <h1 class="section-title">
+        A Letter<br>
+        <span>For My Love</span>
+      </h1>
+
+      <div class="letter-card">
+
+        <div class="letter-decoration">♡</div>
+
+        <p class="letter-heading">
+          Untuk seseorang yang istimewa...
+        </p>
+
+        <p>
+          Selamat ulang tahun, sayangku.
+        </p>
+
+        <p>
+          Terima kasih sudah hadir dan menjadi bagian indah
+          dalam hidupku. Semoga di usia yang baru ini,
+          kamu selalu diberikan kebahagiaan, kesehatan,
+          ketenangan, dan semua hal baik yang kamu impikan.
+        </p>
+
+        <p>
+          Jangan pernah berhenti tersenyum.
+          Kamu pantas mendapatkan banyak hal indah
+          di dunia ini. Semoga aku juga bisa terus
+          menjadi salah satu alasan di balik senyummu.
+        </p>
+
+        <p>
+          Aku mungkin tidak selalu bisa memberikan
+          sesuatu yang besar, tapi aku ingin kamu tahu
+          bahwa kamu sangat berarti bagiku.
+        </p>
+
+        <p class="letter-sign">
+          With all my love,<br>
+          <span>Someone who loves you ♡</span>
+        </p>
+
+      </div>
+
+      <button class="main-button" id="toEnding">
+        Satu hal lagi... ♡
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- ENDING SCREEN -->
+  <section class="screen" id="endingScreen">
+
+    <div class="content ending-content">
+
+      <div class="big-heart">♥</div>
+
+      <p class="small-title">TODAY IS YOUR DAY</p>
+
+      <h1 class="section-title">
+        Happy Birthday<br>
+        <span>My Favorite Person</span>
+      </h1>
+
+      <p class="description">
+        Semoga hari ini dan hari-hari berikutnya<br>
+        selalu dipenuhi cinta dan kebahagiaan.
+      </p>
+
+      <div class="divider">✦ ♡ ✦</div>
+
+      <h2 class="ending-message">
+        I love you, always.
+      </h2>
+
+      <button class="main-button" id="restartButton">
+        Ulangi kejutan ♡
+      </button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
